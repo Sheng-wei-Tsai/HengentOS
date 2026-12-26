@@ -1,0 +1,30 @@
+.welcome { width:min(640px, 92%); margin:clamp(22px,6vh,80px) auto; overflow-wrap:anywhere }
+.welcome header,.welcome footer,.welcome strong,.modules li { display:flex; align-items:center; justify-content:space-between; gap:12px }
+.welcome strong { font-size:17px; color:var(--text-bright) }
+.welcome h1 { font-size:clamp(25px,4vw,34px); margin:32px 0 4px; line-height:1.25; letter-spacing:-.025em }
+.welcome p { margin:4px 0 16px; color:#a5acb9 }
+.welcome form,.modules { border:1px solid var(--border-strong); border-radius:16px; background:#131517; padding:clamp(16px,3vw,26px); margin:20px 0 }
+.welcome details,.welcome footer { border-top:1px solid var(--border); margin-top:18px; padding-top:18px }
+.welcome summary,.modules summary { cursor:pointer; font-weight:600; color:var(--text-bright) }
+.fields,.modules ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 18px }
+.welcome label { display:block; font-size:13px }
+.welcome input:not([type=checkbox]),.welcome button { color:inherit; font:inherit; border:1px solid var(--border-strong); background:var(--bg); border-radius:8px; padding:10px 12px }
+.welcome input:not([type=checkbox]) { display:block; width:100%; margin-top:5px }
+.welcome input::placeholder { color:#969da9 }
+.welcome input[type=checkbox] { margin:16px 6px 0 0 }
+.welcome button { cursor:pointer; font-weight:600; flex-shrink:0 }
+.welcome footer button { background:#aab4ff; color:#12152c }
+.welcome button:hover { border-color:#bfcbff }
+.welcome small,.modules small { color:#a2a9b8 }
+.welcome [role=alert] { color:var(--amber) }
+.modules { padding:16px 20px; margin:0 0 16px }
+.modules ul { list-style:none; padding:0; margin-bottom:0; gap:0 36px }
+.modules li { border-top:1px solid var(--border); padding:9px 0 }
+.modules span { color:#b6bac5; font-size:13px }
+.modules [data-state=ready] { color:var(--green) }
+@media(max-width:580px) {
+  .fields,.modules ul { grid-template-columns:1fr }
+  .welcome h1 { margin-top:22px }
+  .welcome footer { flex-wrap:wrap }
+  .welcome footer button { width:100% }
+}

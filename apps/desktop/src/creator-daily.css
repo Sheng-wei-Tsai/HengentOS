@@ -1,0 +1,354 @@
+/* Local-only Creator & Career Daily panel for HengentOS Command Center (#14). */
+
+.cd-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.cd-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px 14px;
+}
+
+.cd-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cd-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cd-title-row h3 {
+  margin: 0;
+  font-size: 16px;
+  color: var(--text-bright);
+}
+
+.cd-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cd-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.cd-pill.is-current {
+  border-color: rgba(61, 214, 140, 0.45);
+  color: var(--green);
+  background: rgba(61, 214, 140, 0.1);
+}
+
+.cd-pill.is-stale,
+.cd-pill.is-partial {
+  border-color: rgba(242, 201, 76, 0.45);
+  color: var(--amber);
+  background: rgba(242, 201, 76, 0.1);
+}
+
+.cd-pill.is-unknown,
+.cd-pill.is-unavailable {
+  border-color: rgba(247, 107, 107, 0.45);
+  color: var(--red);
+  background: rgba(247, 107, 107, 0.1);
+}
+
+.cd-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cd-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.cd-meta code {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.cd-gate {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+}
+
+.cd-gate p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.cd-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-bright);
+  cursor: pointer;
+}
+
+.cd-checkbox input {
+  margin-top: 3px;
+  flex: none;
+}
+
+.cd-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cd-banner {
+  padding: 10px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.cd-banner.is-stale {
+  border-color: rgba(242, 201, 76, 0.5);
+  color: var(--amber);
+}
+
+.cd-banner.is-unknown {
+  border-color: rgba(247, 107, 107, 0.45);
+  color: var(--text-bright);
+}
+
+.cd-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.cd-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  min-width: 0;
+}
+
+.cd-kpi span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.cd-kpi strong {
+  font-size: 20px;
+  color: var(--text-bright);
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-footnote {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.cd-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.cd-section h4 {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: none;
+}
+
+.cd-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.cd-count-note {
+  font-size: 11px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-sources {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cd-source {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  min-width: 0;
+}
+
+.cd-source-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cd-source-head strong {
+  color: var(--text-bright);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.cd-source p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.cd-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cd-filter {
+  padding: 5px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--panel-alt);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cd-filter[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text-bright);
+}
+
+.cd-events-scroll {
+  max-height: min(440px, 52vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 8px 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+}
+
+.cd-events {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cd-event {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+  min-width: 0;
+}
+
+.cd-event:first-child {
+  border-top: 0;
+}
+
+.cd-event-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.cd-event-time {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-event-title {
+  margin: 0;
+  color: var(--text-bright);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.cd-event-url {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 740px) {
+  .cd-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cd-sources {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cd-event-time {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,46 @@
+[profile]
+language = "en"
+# display_name = "Alex"
+# github_user = "example"
+# time_zone = "Europe/Paris"
+# australian_scoring = true
+
+[paths]
+# Omit to use folders in your home. Use absolute paths for overrides.
+# projects_dir = "/Volumes/Work/Projects"
+# courses_dir = "/Volumes/Work/Courses"
+# brain_dir = "/Volumes/Work/Notes"
+# data_dir = "/Volumes/Work/LearnForge"
+# job_search_dir = "/Volumes/Work/Applications"
+
+[tools]
+# resume, career_index, job_funnel, market_dir, tailor, applications_dir,
+# agentos_pm_dir and python are optional absolute paths.
+
+[ai]
+gemini_model = "gemini-3.5-flash-lite"
+ollama_url = "http://127.0.0.1:11434"
+ollama_model = "qwen2.5:7b"
+ollama_embed_model = "granite-embedding:278m"
+ollama_keep_alive = "0"
+daily_external_limit = 3
+daily_local_course_limit = 1
+
+[guard]
+max_ram_percent = 75.0
+max_cpu_percent = 70.0
+max_swap_used_gb = 4.0
+min_battery_percent = 30.0
+require_normal_memory_pressure = true
+fallback_to_cloud_when_busy = false
+
+[media]
+enable_clip_download = false
+clip_duration_secs = 75
+
+[projects_focus]
+active = []
+
+[quality]
+min_signal_score = 65
+block_hype_clickbait = true

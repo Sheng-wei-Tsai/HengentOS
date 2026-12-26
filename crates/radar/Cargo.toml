@@ -1,0 +1,13 @@
+[package]
+name = "learnforge-radar"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+learnforge-ai = { path = "../ai" }
+learnforge-core = { path = "../core" }
+learnforge-storage = { path = "../storage" }
+notify.workspace = true
+tokio.workspace = true
