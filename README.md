@@ -2,7 +2,7 @@
 
 A macOS command center for developers. See what needs attention across your Mac, local projects, AI plans and subscriptions. Try the interactive browser demo in English or Traditional Chinese before connecting any tools.
 
-[繁體中文](docs/zh-TW.md) · [Privacy and data sources](PRIVACY.md)
+**[Live demo · 線上展示](https://hengentos.vercel.app/)** · [繁體中文](docs/zh-TW.md) · [Privacy and data sources](PRIVACY.md)
 
 ![HengentOS command center showing a fictional workspace](docs/command-center.png)
 
