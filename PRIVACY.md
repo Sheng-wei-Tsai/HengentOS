@@ -16,3 +16,9 @@ The repository includes fictional examples and screenshots generated from the br
 ## Before sharing a fork
 
 Keep local data, environment files, logs and exports outside the repository. To install the optional Git check for this clone, run `git config --local core.hooksPath scripts` only if you have no existing Git hooks to preserve. Use `HENGENTOS_PRIVATE_TERMS` to point to a local text file outside this repository with one private term per line. Run `bash scripts/privacy-check.sh --tree` before committing. The scanner is a safeguard with limited patterns. Review images and commit metadata manually too. Never attach personal logs to a public issue.
+
+## Publishing changes
+
+The public repository checks Git objects on pushes and pull requests. The check reads the scanner from the default branch, inspects commit history and rejects personal author details, common contact patterns and unreviewed new media. It suppresses match details in CI logs. Maintainer releases use the local Git identity `HengentOS <maintainer@hengentos.invalid>` for both author and committer.
+
+Run `bash scripts/public-audit.sh` after committing and before pushing. Keep the private-term check enabled on the publishing machine. GitHub Actions runs after objects reach GitHub, so it cannot prevent a sensitive branch from being uploaded. Never use real data in a branch, issue, pull request or screenshot.
