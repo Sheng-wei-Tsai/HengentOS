@@ -4,3 +4,6 @@ allowBuilds:
   esbuild: true
 onlyBuiltDependencies:
   - esbuild
+# GHSA-238p-pmpm-9mq7: Mermaid 11 still requests KaTeX 0.16.
+overrides:
+  "mermaid@11>katex": "0.18.2"
