@@ -6,6 +6,12 @@ A macOS command center for developers. See what needs attention across your Mac,
 
 ![HengentOS command center showing a fictional workspace](docs/command-center.png)
 
+## Browser history and window restore · 1.5.0
+
+Open **Mac → Browsers** in the demo to search sample windows, expand a saved session or preview smart groups. The website cannot read or change your tabs.
+
+On macOS, open **Mac → Browsers → Connections** and prepare the Chrome folder. Load that folder as an unpacked extension in Chrome. Keep the folder private. It contains a local pairing key. When upgrading, keep the same profile and extension ID to preserve history. Review the [setup and recovery guide](apps/chrome-tab-library/README.md) before closing windows. Other browser integrations are experimental.
+
 ## Try the demo
 
 Fork this repository, clone your fork and open the checkout in a terminal. Use Node 22.12 or newer and pnpm 12. The browser demo uses synthetic records and requires no API key or sign-in.

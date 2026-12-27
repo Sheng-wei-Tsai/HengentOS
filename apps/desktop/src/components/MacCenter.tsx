@@ -1,3 +1,4 @@
+import { BrowserHub } from "./BrowserHub";
 import { useEffect, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { example, type AppEntry, type Inventory } from "../localApps";
@@ -11,7 +12,7 @@ import {
 import { LocalApps } from "./LocalApps";
 import { LocalServers } from "./NetworkPanel";
 
-type View = "apps" | "startup" | "processes" | "servers";
+type View = "browsers" | "apps" | "startup" | "processes" | "servers";
 type Props = { zh: boolean; demo: boolean };
 
 export function MacCenter({ zh, demo }: Props) {
@@ -160,6 +161,7 @@ export function MacCenter({ zh, demo }: Props) {
 
   const tabs: [View, string, number?][] = [
     ["apps", t("應用程式", "Apps"), snapshot?.data.apps.length],
+    ["browsers", t("瀏覽器", "Browsers")],
     ["startup", t("啟動項目", "Startup"), mac?.startup.length],
     ["processes", t("背景程序", "Processes"), mac?.processes.length],
     ["servers", t("開發伺服器", "Servers")],
@@ -233,6 +235,7 @@ export function MacCenter({ zh, demo }: Props) {
           onAction={manage}
         />
       </div>
+      {view === "browsers" && <BrowserHub zh={zh} demo={demo} />}
       {view === "servers" && (
         <div className="net">
           <LocalServers lang={zh ? "zh" : "en"} isDemo={demo} />

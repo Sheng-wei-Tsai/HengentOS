@@ -1,0 +1,66 @@
+* { box-sizing:border-box }
+[hidden], #status:empty { display:none !important }
+body { margin:0; min-width:380px; background:#f3f6f8; color:#193144; font:14px/1.5 system-ui; accent-color:#087466 }
+header, div, nav, label, form { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+header { background:#122e3b; color:white; padding:15px max(18px, calc((100% - 1060px)/2)); justify-content:space-between }
+header strong { font-size:17px; display:flex; align-items:center; gap:10px }
+header i { width:18px; height:15px; border:2px solid #6fe2ca; border-radius:4px; box-shadow:-4px -4px #33766f; margin:4px 0 0 4px }
+em { font-style:normal; font-weight:450 }
+header small { color:#a3ecdb }
+main { max-width:1096px; margin:auto; padding:24px 18px }
+h1,h2,p { margin:0 }
+h1 { font-size:25px; letter-spacing:-.5px; flex:1 }
+h2 { font-size:16px; flex:1 }
+small,p { font-size:12px; color:#546a7c }
+p { margin:7px 0 14px }
+nav { border-bottom:1px solid #d3dfe4; margin-bottom:18px }
+nav button { border:0; border-bottom:3px solid transparent; background:none; border-radius:0; padding:10px 16px; color:#53697a; font-weight:600 }
+nav [aria-pressed=true] { color:#066959; border-color:#067867 }
+button,input,select { border:1px solid #cbd8df; background:white; color:inherit; font:inherit; border-radius:8px; padding:8px 11px; min-width:0 }
+button,summary,label { cursor:pointer }
+button:hover, label:hover { background:#ebf6f4 }
+:focus-visible { outline:3px solid #458fcb; outline-offset:1px }
+.primary { color:white; background:#076d60; border-color:#076d60; flex:1; font-weight:600 }
+.primary:hover { background:#09554c }
+#archive,#close { color:#963d29; border-color:#e2bdb1 }
+#archive:hover,#close:hover { background:#fff3ed }
+fieldset { border:0; padding:0; margin:0; min-width:0 }
+#manual { display:grid; grid-template-columns: minmax(280px, 34%) minmax(0,1fr); gap:20px; align-items:start }
+aside,.panel,#sessions { display:block; min-width:0; border:1px solid #dae4e9; background:white; border-radius:15px; padding:18px; box-shadow:0 3px 8px #162c3805 }
+#overview { max-height:70vh; overflow:auto; padding:4px; margin:10px -4px -4px }
+#overview button { width:100%; text-align:left; padding:14px; margin-bottom:10px; border-radius:10px; font-size:12px; color:#4d6472 }
+#overview [aria-pressed=true] { background:#eef9f6; border-color:#128574; box-shadow:0 0 0 1px #128574 }
+#overview b { color:#152f40; font-size:16px }
+#overview strong { color:#19574e; font-size:13px }
+.bar { margin:12px 0 8px; height:6px; gap:2px; overflow:hidden; border-radius:6px }
+.bar i { height:100% }
+.legend i { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:4px }
+.legend { gap:4px 12px }
+b,span { flex:1; min-width:0; overflow-wrap:anywhere; white-space:pre-line }
+select,#search,#lookup,#name { width:100% }
+#windows,#alias { flex:1; font-weight:600 }
+#search,#lookup,#name,#mode,form { margin:12px 0 }
+form p { width:100%; margin:0 }
+section { max-height:32vh; overflow:auto; margin:10px 0; font-size:12px }
+label { padding:10px 6px; border-bottom:1px solid #edf0f2; color:#52697a; flex-wrap:nowrap }
+label:has(:checked) { background:#eff9f7 }
+label span::first-line { font-size:14px; color:#173144; font-weight:550 }
+input[type=checkbox] { width:16px; height:16px; flex:none }
+#rules input { width:50% }
+summary { padding:6px 0; color:#07685c; font-weight:600; overflow-wrap:anywhere }
+hr { border:0; border-top:1px solid #dee7ec; margin:20px 0 }
+#status { position:sticky; top:0; background:#dbf4ed; padding:10px; color:#10524a; overflow-wrap:anywhere; z-index:1 }
+#records article { padding:14px; border:1px solid #d7e1e6; border-radius:10px; margin-bottom:10px }
+#records details { margin-top:8px; border-top:1px solid #dee7ec }
+#records span { font-size:12px; min-width:130px }
+#records details div { padding:8px 0 }
+@media(max-width:759px) {
+  main { padding:14px }
+  #manual { grid-template-columns:minmax(0,1fr); gap:12px }
+  #overview { max-height:250px }
+  h1 { font-size:20px }
+  #archive { width:100% }
+  aside,.panel,#sessions { padding:12px }
+  button { padding:7px 9px; font-size:13px }
+  #windows { scroll-margin-top:44px }
+}

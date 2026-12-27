@@ -4,6 +4,10 @@
 
 The repository includes fictional examples and screenshots generated from the browser demo. The demo does not need access to a Mac profile, a mailbox or a billing account. Interface preferences such as language may be saved in browser storage.
 
+## Browser connection
+
+The optional extension stores saved windows, including full URLs and titles, in the browser profile. Automatic snapshots are off by default. Pairing shares normal window details with the desktop app in memory over authenticated loopback on port 43879. Keep the generated extension directory and pairing keys private. Restoring a tab visits the saved URL and cannot recover unsaved form input.
+
 ## Desktop
 
 - HengentOS uses the current macOS home directory. Settings and plan records live under `~/Library/Application Support/HengentOS/`. The main profile is `config/learnforge.toml` within that directory. Older learning tools may use `~/Library/Application Support/LearnForge/`. Native actions can write an audit log under `~/.local/state/hengentos/`.

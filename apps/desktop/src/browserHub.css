@@ -1,0 +1,194 @@
+.bh {
+  --mint: #70dfcc;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.bh h3 {
+  font-size: 19px;
+  margin: 0;
+  color: var(--text-bright);
+}
+.bh button,
+.bh input:not([type="checkbox"]),
+.bh select {
+  font: inherit;
+  font-size: 13px;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  color: inherit;
+  background: var(--panel-alt);
+  padding: 7px 12px;
+}
+.bh button {
+  cursor: pointer;
+}
+.bh button:disabled {
+  cursor: default;
+  opacity: 0.46;
+}
+.bh button:hover:enabled {
+  border-color: var(--mint);
+}
+.bh button.bh-primary,
+.bh nav button[aria-pressed="true"] {
+  color: var(--mint);
+  background: #14312d;
+  border-color: #24574e;
+}
+.bh-line,
+.bh-tools,
+.bh nav,
+.bh form,
+.bh-tab,
+.bh-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.bh-line,
+.bh-tools,
+.bh form {
+  flex-wrap: wrap;
+}
+.bh-line {
+  justify-content: space-between;
+}
+.bh-tools,
+.bh-settings article {
+  margin: 14px 0;
+}
+.bh nav {
+  margin: 16px 0;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.bh nav button {
+  background: none;
+  border-color: transparent;
+}
+.bh input[type="search"] {
+  flex: 1 1 180px;
+}
+.bh small,
+.bh-count {
+  font-size: 12px;
+  color: #a2acbc;
+}
+.bh .bh-on,
+.bh [role="status"],
+.bh-chevron {
+  color: var(--mint);
+}
+.bh-row,
+.bh-settings article {
+  border: 1px solid var(--border-strong);
+  background: var(--panel);
+  border-radius: 12px;
+  margin-bottom: 10px;
+  padding: 16px;
+}
+.bh button.bh-head {
+  padding: 0;
+  background: none;
+  flex: 1;
+  text-align: left;
+  border: 0;
+}
+.bh-head > span:last-child,
+.bh-info {
+  min-width: 0;
+  flex: 1;
+}
+.bh strong,
+.bh-tab small,
+.bh-info > div {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.bh strong {
+  font-size: 15px;
+  color: var(--text-bright);
+  margin-top: 4px;
+}
+.bh-chevron {
+  font-size: 20px;
+  width: 16px;
+}
+.bh-tab {
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.bh-icon,
+.bh em {
+  background: #1c3533;
+  color: var(--mint);
+  font: 12px var(--mono);
+  padding: 3px 5px;
+  border-radius: 5px;
+  margin-right: 5px;
+}
+.bh-icon {
+  width: 21px;
+  text-align: center;
+  margin: 0;
+}
+.bh input[type="checkbox"] {
+  accent-color: var(--mint);
+}
+.bh-empty {
+  padding: 44px 20px;
+  text-align: center;
+  border: 1px dashed var(--border-strong);
+  border-radius: 12px;
+}
+.bh-empty button {
+  display: block;
+  margin: 14px auto 0;
+}
+.bh-settings form {
+  margin: 10px 0;
+}
+.bh-warn {
+  padding: 10px;
+  color: #f5c97b;
+}
+.bh-warn button {
+  margin: 4px;
+}
+@media (max-width: 600px) {
+  .bh nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .bh-row,
+  .bh-settings article {
+    padding: 11px;
+  }
+  .bh button.bh-head {
+    flex-basis: 100%;
+  }
+  .bh-tab {
+    gap: 6px;
+  }
+  .bh button {
+    padding: 8px;
+  }
+  .bh-info > div,
+  .bh-info small {
+    white-space: normal;
+  }
+  .bh-tools input[type="search"],
+  .bh-tools select {
+    width: 100%;
+  }
+  .bh form input {
+    flex: 1;
+  }
+}

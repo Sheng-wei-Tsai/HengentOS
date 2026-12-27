@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<title>HengentOS 分頁庫</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><strong><i aria-hidden="true"></i>HengentOS <em>分頁庫</em></strong><small>僅存本機</small></header>
+<main>
+<div class="hero"><h1 id="stats">讀取視窗中…</h1><button id="refresh">重新整理</button>
+<button id="archive">儲存並關閉所有視窗…</button></div>
+<p>整批收納包含釘選與播放中的分頁，不含無痕視窗。確認後才會關閉。</p>
+<nav><button id="current" aria-pressed="true">目前視窗</button><button id="past" aria-pressed="false">收納歷史</button></nav>
+<p id="status" role="status"></p>
+<fieldset id="sessions" hidden><div><b>收納歷史</b><small id="total"></small></div>
+<input type="search" id="lookup" placeholder="搜尋所有收納的標題或網址" aria-label="搜尋收納歷史">
+<article id="records"></article>
+</fieldset>
+<fieldset id="manual">
+<aside>
+<div><h2>視窗總覽</h2><small>依網域推估用途</small></div>
+<article id="overview"></article>
+</aside>
+<div class="panel">
+<div><select id="windows" aria-label="目標視窗"></select><button id="rename">改名</button></div>
+<form id="editor" hidden><input id="alias" maxlength="40" aria-label="本次瀏覽的視窗名稱" placeholder="留白恢復預設名稱"><button>儲存</button><button type="button" id="cancel">取消</button><p>名稱僅在本次 Chrome 工作階段保留。</p></form>
+<input type="search" id="search" aria-label="搜尋分頁" placeholder="搜尋此視窗的標題或網址">
+<div><b id="count"></b><button id="all">全選此視窗結果</button><button id="none">清除選取</button></div>
+<section id="live"></section>
+<select id="mode" aria-label="分組方式">
+<option value="site">依網站分組</option>
+<option value="smart">智慧分類 · 本機網站規則</option>
+</select>
+<details id="preview">
+<summary>分組預覽與規則</summary>
+<p>勾選分頁後可改名，同名合併，留白略過。未知網站保留網域。僅套用至本次勾選，保留釘選與既有群組。</p>
+<section id="rules"></section>
+<button id="group">套用分組</button>
+</details>
+<input id="name" maxlength="100" aria-label="集合名稱" placeholder="集合名稱">
+<div><button id="save" class="primary">只儲存</button><button id="close">儲存並關閉所選分頁…</button></div>
+<p>網址可能包含私人查詢參數。分組不會釋放記憶體。</p>
+<hr>
+<div><b>本機收藏</b><button id="export">匯出 JSON</button><button id="import">匯入 JSON</button></div>
+<input hidden type="file" id="file" accept=".json,application/json">
+<p>匯入只會新增收藏。請確認網址可信，再開啟至上方視窗。</p>
+<select id="collections" aria-label="選擇集合"></select>
+<section id="saved"></section>
+<button id="restore" class="primary">開啟所選（最多 5 頁）</button>
+</div>
+</fieldset>
+</main>
+<script type="module" src="popup.mjs"></script>
+<script type="module" src="history.mjs"></script>
+</body>
+</html>

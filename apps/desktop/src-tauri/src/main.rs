@@ -6,6 +6,8 @@ mod context_health;
 mod creator_daily;
 mod generate_application;
 mod local_apps;
+mod browser_hub;
+mod chrome_library;
 mod mac_center;
 mod market_panel;
 mod menubar;
@@ -653,6 +655,8 @@ fn main() {
             resource_commands::resource_snapshot,
             local_apps::local_app_inventory,
             local_apps::app_action,
+            browser_hub::browser_hub,
+            chrome_library::chrome_library,
             mac_center::mac_snapshot,
             mac_center::startup_action,
             mac_center::open_login_items,

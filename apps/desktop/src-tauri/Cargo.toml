@@ -25,3 +25,9 @@ tauri = { version = "2", features = ["tray-icon"] }
 tauri-plugin-autostart = "2"
 tauri-plugin-notification = "2"
 tauri-plugin-dialog = "2"
+ring = "0.17"
+httparse = "1"
+base64 = "0.22"
+
+[dev-dependencies]
+sha2 = "0.10"

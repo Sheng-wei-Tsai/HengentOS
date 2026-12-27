@@ -2090,8 +2090,10 @@ name = "learnforge-desktop"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "base64 0.22.1",
  "chrono",
  "hengentos-control",
+ "httparse",
  "learnforge-core",
  "learnforge-game",
  "learnforge-guard",
@@ -2101,8 +2103,10 @@ dependencies = [
  "learnforge-storage",
  "libc",
  "plist",
+ "ring",
  "serde",
  "serde_json",
+ "sha2 0.10.9",
  "tauri",
  "tauri-build",
  "tauri-plugin-autostart",

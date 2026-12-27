@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "background": {"service_worker":"hub-worker.mjs","type":"module"},
+  "name": "HengentOS 分頁庫",
+  "version": "1.5.0",
+  "description": "依主機整理分頁，在本機保存與找回工作集合。",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "storage",
+    "alarms",
+    "favicon"
+  ],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "incognito": "not_allowed",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0HwD9ez3k1V8+WCjTtdtquwbklSmJC74RFKqXYeQuU+H2mtgR6p8CbwnPJ7OG5eyWrImJUc+DwXl33qn7tEILBEkl5vLK36z0dZrdVWBO9f987yfuXgwl0H6jm2I77yToJe9noZeieZVZRJXNGgsWB28ZsL3pCUpRVGBdut9lyssXo3z6W4jwWTGyg1km2QDA6hRcWkjjXkcdaTjMKTevzHbVBB/o5V/jn2awJRf/k9g0RgZAugTveH6ytLBG+8kYxLf65wonacn5xAY/GTOtqmUrdJCZpPt0LkbV6jA8peirVmXpGF5JRuEDwqMUan686GX8y2yo8Ne1EmUl6ZBowIDAQAB"
+}
